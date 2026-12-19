@@ -122,6 +122,9 @@ Fülle die folgende Tabelle aus:
 ```bash
 docker exec -it lab03-analyst bash
 
+# Der Analyst teilt den Netzwerk-Namespace mit dem Server.
+# eth0 ist das Interface des Servers → hier laeuft der gesamte TLS-Traffic.
+
 # Verkehr auf dem Netz aufzeichnen, auf Port 443 filtern
 tshark -i eth0 -f "tcp port 443" \
   -Y "tls" -V 2>/dev/null | head -80

@@ -151,7 +151,7 @@ _______________________________________________________
 **Jetzt im Vergleich HTTP (unverschlüsselt):**
 ```bash
 # Im Analyst-Terminal: Filter auf Port 80
-tshark -i eth0 -f "tcp port 80" -A 2>/dev/null | head -40 &
+tshark -i eth0 -f "tcp port 80" -V 2>/dev/null | head -40
 
 # Im Client-Terminal:
 curl http://10.30.0.10/api/secret
